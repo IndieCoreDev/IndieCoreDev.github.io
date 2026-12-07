@@ -74,11 +74,11 @@
       </li>
       <li class="card">
         <h2>Accessible image lightbox — focus trap, restore, and the visibility trap</h2>
-        <p>My lightbox was invisible and still in the tab order. Fixing that broke focus handling silently, because focus() on a hidden element reports nothing.</p>
+        <p>An element at opacity 0 still receives pointer events and stays in the tab order. What stops the clicks, what stops the keyboard, and a focus() that fails silently.</p>
         <p class="files"><code>lightbox.css</code> <code>lightbox.js</code></p>
         <p class="links">
           <a href="https://gist.github.com/IndieCoreDev/94c7819fac39ad0f3b181aa84013a414">Read the code</a>
-          <a href="https://www.indiecore.net/blog/opacity-zero-is-not-hidden/">opacity 0 does not hide anything</a>
+          <a href="https://www.indiecore.net/blog/opacity-zero-is-not-hidden/">opacity: 0 still gets clicks and keyboard focus</a>
         </p>
       </li>
       <li class="card">
@@ -141,7 +141,7 @@
         <p class="files"><code>handoff-prompt.md</code></p>
         <p class="links">
           
-          <a href="https://www.indiecore.net/blog/chatgpt-reached-maximum-length-for-this-conversation/">ChatGPT conversation length limit: my fix</a>
+          <a href="https://www.indiecore.net/blog/chatgpt-reached-maximum-length-for-this-conversation/">ChatGPT: maximum length for this conversation</a>
         </p>
       </li>
     </ul>
